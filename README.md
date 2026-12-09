@@ -6,11 +6,20 @@
 
 One original one-liner about being lazy, written for "The Funniest Lazy One-Liner" on make.fun. Running the program copies the joke from `entry.txt` to `/output/entry.txt` — a single line, no longer than 200 characters.
 
+The entry is 84 characters:
+
+> I joined a gym for the chairs — the walk from the car park already counts as cardio.
+
 ## Run it
 
 ```sh
 node main.ts
 ```
+
+Set `MAKEFUN_OUTPUT_DIR` to write somewhere other than `/output`.
+The run is deterministic: running it twice produces byte-identical output,
+and the output is the one-liner itself (the trailing newline in `entry.txt`
+is stripped).
 
 ---
 
